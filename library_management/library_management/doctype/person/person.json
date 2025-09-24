@@ -6,7 +6,8 @@
  "engine": "InnoDB",
  "field_order": [
   "person_name",
-  "lastname_field"
+  "lastname_field",
+  "date_time"
  ],
  "fields": [
   {
@@ -18,12 +19,17 @@
    "fieldname": "lastname_field",
    "fieldtype": "Data",
    "label": "lastname"
+  },
+  {
+   "fieldname": "date_time",
+   "fieldtype": "Date",
+   "label": "\u0e2a\u0e27\u0e31\u0e2a\u0e14\u0e35\u0e27\u0e31\u0e19\u0e1e\u0e38\u0e18"
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2025-07-30 12:02:26.391994",
+ "modified": "2025-09-24 12:00:15.481850",
  "modified_by": "Administrator",
  "module": "Library Management",
  "name": "person",
